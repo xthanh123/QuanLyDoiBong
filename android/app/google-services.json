@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "182329745465",
+    "project_id": "quan-ly-doi-bong-98ff4",
+    "storage_bucket": "quan-ly-doi-bong-98ff4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:182329745465:android:54221fb78404b98e88ede8",
+        "android_client_info": {
+          "package_name": "com.example.quan_ly_doi_bong"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6EY6KktWPW_TnlmqHPLTW7FRpE8i17jI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
